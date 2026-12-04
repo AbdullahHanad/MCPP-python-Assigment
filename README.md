@@ -1,4 +1,4 @@
-🐍 MCPP PYTHON PROJECT
+💻 MCPP PYTHON PROJECT
 
 Modern Computing and Python Programming
 
