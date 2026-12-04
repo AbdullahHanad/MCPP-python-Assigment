@@ -69,11 +69,11 @@ The main program imports the custom module and provides a menu to access these o
 
 MCPP-Python-Assignment/
 
-├──>calculator.py   → Calculator application
-├──> patterns.py     → Multiplication grid
-├──> mymath.py       → Mathematical functions
-├──> main.py         → Main module interface
-└──> README.md       → Project documentation
+──>calculator.py   → Calculator application
+──> patterns.py     → Multiplication grid
+──> mymath.py       → Mathematical functions
+──> main.py         → Main module interface
+──> README.md       → Project documentation
 
 ━━━━━━━━━━━━━━━━━━━━━━━━
 
